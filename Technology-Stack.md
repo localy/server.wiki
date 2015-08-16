@@ -2,4 +2,5 @@
 * Nginx
 * NodeJs
 * Elastic
+* rabbitmq
 * mysql
