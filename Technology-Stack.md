@@ -1,0 +1,4 @@
+* Nginx
+* NodeJs
+* Elastic
+* mysql
